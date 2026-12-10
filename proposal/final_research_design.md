@@ -40,3 +40,4 @@ The study operationalizes the **Technology–Organization–Environment (TOE)** 
 - Mell, P., & Grance, T. (2011). *The NIST definition of cloud computing* (Special Publication 800-145). National Institute of Standards and Technology.
 - Senyo, P. K., Addae, E., & Boateng, R. (2018). Cloud computing research: A review of research themes, frameworks, methods and future research directions. *International Journal of Information Management, 38*(1), 128–139.
 - Tornatzky, L. G., & Fleischer, M. (1990). *The processes of technological innovation.* Lexington Books.
+

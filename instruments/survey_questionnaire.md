@@ -55,3 +55,11 @@
 ## Section D: Open-Ended Perspectives
 29. What do you consider the biggest challenge preventing SMEs in Ethiopia from adopting cloud computing?
 30. In your opinion, what should be done to encourage cloud computing adoption among Ethiopian SMEs?
+
+---
+
+## Instrument Adaptation & Source Attribution
+This questionnaire was adapted from established Technology–Organization–Environment (TOE) cloud adoption studies and Ethiopian SME research to fit the local Ethiopian context:
+- **TOE Framework & Core Constructs:** Adapted from Tornatzky and Fleischer (1990) and cloud adoption review syntheses by Senyo et al. (2018), using NIST cloud service definitions (Mell & Grance, 2011).
+- **Ethiopian Infrastructural, Security, Skills & Awareness Items (Sections B & C):** Adapted from empirical findings on Ethiopian enterprises and SMEs by Seifu et al. (2017), Melese (2017), and Woldegebreal (2018).
+- **Developing-Economy Cost, Management & Readiness Items (Section C):** Adapted from SME cloud adoption constructs tested in comparable East African/developing contexts by Ali et al. (2023), supplemented with Ethiopia-specific foreign-currency and local-provider items aligned with Digital Ethiopia policy priorities (FDRE, 2020).

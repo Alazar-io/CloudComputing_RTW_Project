@@ -26,3 +26,4 @@ This study adheres to standard academic research ethics principles—autonomy, b
 ## 5. Non-Maleficence & Transparency
 - Questions avoid proprietary financial figures, customer records, or security credentials that could expose an SME to commercial or cybersecurity risk.
 - Findings from this cross-sectional study are reported honestly as associations without causal claims or fabricated data.
+

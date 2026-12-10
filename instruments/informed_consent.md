@@ -29,3 +29,4 @@ By selecting **"Yes, I agree to participate"** on the questionnaire or giving ve
 1. You have read and understood the information above;
 2. You are an authorized representative (owner, manager, or IT decision-maker) of a registered Ethiopian SME; and
 3. You voluntarily consent to participate in this study.
+

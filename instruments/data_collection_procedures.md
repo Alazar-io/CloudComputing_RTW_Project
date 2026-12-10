@@ -26,3 +26,4 @@
 - **Survey Recording:** Export responses to CSV, immediately strip timestamps and any incidental identifiers, and assign sequential IDs (`R01`–`Rn`).
 - **Interview Recording:** With permission, take structured notes and/or audio recordings; transcribe and translate (if needed) into English using anonymized IDs (`I01`–`In`).
 - **Protection:** Store raw exports and transcripts in password-protected, access-restricted project folders accessible only to the research group and instructor.
+
