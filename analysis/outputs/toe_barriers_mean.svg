@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="254" viewBox="0 0 760 254">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Mean TOE Barrier Scores (1 = Strongly Disagree, 5 = Strongly Agree)</text>
+<text x="24" y="50" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Composite construct means across n = 21 Ethiopian SMEs</text>
+<text x="248" y="88" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">ORG Barrier</text>
+<rect x="260" y="72" width="410" height="22" rx="4" fill="#f3f4f6"/>
+<rect x="260" y="72" width="282.9" height="22" rx="4" fill="#dc2626"/>
+<text x="550.9" y="88" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">3.45</text>
+<text x="248" y="126" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">FIN Barrier</text>
+<rect x="260" y="110" width="410" height="22" rx="4" fill="#f3f4f6"/>
+<rect x="260" y="110" width="267.3" height="22" rx="4" fill="#dc2626"/>
+<text x="535.3" y="126" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">3.26</text>
+<text x="248" y="164" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">TECH Barrier</text>
+<rect x="260" y="148" width="410" height="22" rx="4" fill="#f3f4f6"/>
+<rect x="260" y="148" width="240.3" height="22" rx="4" fill="#dc2626"/>
+<text x="508.3" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">2.93</text>
+<text x="248" y="202" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">SEC Barrier</text>
+<rect x="260" y="186" width="410" height="22" rx="4" fill="#f3f4f6"/>
+<rect x="260" y="186" width="230.4" height="22" rx="4" fill="#dc2626"/>
+<text x="498.4" y="202" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">2.81</text>
+</svg>
