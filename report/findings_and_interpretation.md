@@ -23,7 +23,7 @@ Matching the quantitative and thematic components of the approved research desig
 ### 5.1 Sample Profile and Cloud Adoption Status
 
 - **Geographic Distribution:** Slightly over half of the participating firms are based in Addis Ababa ($n = 11$, $52.4\%$), while the remaining $10$ firms ($47.6\%$) span nine regional states and city administrations: Amhara ($2$, $9.5\%$), and $1$ firm ($4.8\%$) each in Afar, Central Ethiopia, Dire Dawa, Gambela, Oromia, Sidama, Somali, and South Ethiopia.
-- **Sector Representation:** Information Technology / ICT accounts for $6$ firms ($28.6\%$), followed by Agriculture ($3$, $14.3\%$), Transportation / Logistics ($2$, $9.5\%$), Retail / Wholesale Trade ($2$, $9.5\%$), Hospitality / Tourism ($2$, $9.5\%$), Education ($2$, $9.5\%$), and $1$ firm ($4.8\%$) each in Tourism, Healthcare, Financial Services, and Manufacturing.
+- **Sector Representation:** Information Technology / ICT accounts for $6$ firms ($28.6\%$), followed by Agriculture ($3$, $14.3\%$), Hospitality / Tourism ($3$, $14.3\%$), Transportation / Logistics ($2$, $9.5\%$), Retail / Wholesale Trade ($2$, $9.5\%$), Education ($2$, $9.5\%$), and $1$ firm ($4.8\%$) each in Healthcare, Financial Services, and Manufacturing.
 - **Firm Size and Age:** Most respondents represent micro and small enterprises with $6\text{–}10$ employees ($6$, $28.6\%$) or $11\text{–}30$ employees ($6$, $28.6\%$), followed by $31\text{–}50$ ($4$, $19.0\%$), $1\text{–}5$ ($3$, $14.3\%$), and more than $100$ employees ($2$, $9.5\%$). Nearly two-thirds have operated for $5$ years or less ($1\text{–}5$ years: $9$, $42.9\%$; less than $1$ year: $5$, $23.8\%$).
 - **IT Capacity and Familiarity:** Two-thirds of firms have internal IT capacity—either a dedicated IT department ($7$, $33.3\%$) or one or more IT personnel ($7$, $33.3\%$)—while $4$ ($19.0\%$) manage IT without specialized staff and $3$ ($14.3\%$) outsource IT. Familiarity with cloud computing is concentrated in the middle: *Somewhat familiar* ($8$, $38.1\%$), *Familiar* ($5$, $23.8\%$), *Slightly familiar* ($4$, $19.0\%$), *Very familiar* ($3$, $14.3\%$), and *Not familiar at all* ($1$, $4.8\%$).
 - **Current Cloud Adoption Status:** Overall, $15$ firms ($71.4\%$) are current adopters (*Yes, partially*: $11$, $52.4\%$; *Yes, extensively*: $4$, $19.0\%$), whereas $6$ firms ($28.6\%$) are non-adopters (*No, but we plan to adopt them*: $5$, $23.8\%$; *No, and we have no current plans*: $1$, $4.8\%$).
@@ -35,16 +35,16 @@ Matching the quantitative and thematic components of the approved research desig
 
 Composite construct scores were computed as the mean of valid 1–5 Likert items per respondent (`1 = Strongly Disagree` to `5 = Strongly Agree`).
 
-| Construct | Valid $n$ | Mean | SD | Adopters Mean ($n=15$*) | Non-Adopters Mean ($n=6$) | Welch's $t$ | $p$-value |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Organizational & Skills Barriers (`ORG_Barrier`) | 20 | 3.45 | 1.17 | 3.54 | 3.25 | 0.486 | 0.6384 |
-| Financial & Currency Barriers (`FIN_Barrier`) | 21 | 3.26 | 1.08 | 3.30 | 3.17 | 0.305 | 0.7644 |
-| Technological & Infrastructure Barriers (`TECH_Barrier`) | 21 | 2.93 | 0.92 | 2.75 | 3.38 | -1.420 | 0.1891 |
-| Security, Privacy & Trust Barriers (`SEC_Barrier`) | 21 | 2.81 | 0.82 | 2.65 | 3.21 | -1.611 | 0.1334 |
-| Overall Barrier Index (`Overall_Barrier`) | 21 | 3.04 | 0.77 | 2.95 | 3.25 | -0.800 | 0.4434 |
-| Readiness & Adoption Outlook (`READINESS_Score`) | 21 | 3.32 | 0.69 | 3.20 | 3.62 | -1.665 | 0.1147 |
+| Construct | Valid $n$ | Cronbach's $\alpha$ | Mean | SD | Adopters Mean ($n=15$*) | Non-Adopters Mean ($n=6$) | Welch's $t$ | $p$-value |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Organizational & Skills Barriers (`ORG_Barrier`) | 20 | 0.542 | 3.45 | 1.17 | 3.54 | 3.25 | 0.486 | 0.6384 |
+| Financial & Currency Barriers (`FIN_Barrier`) | 21 | 0.746 | 3.26 | 1.08 | 3.30 | 3.17 | 0.305 | 0.7644 |
+| Technological & Infrastructure Barriers (`TECH_Barrier`) | 21 | 0.787 | 2.93 | 0.92 | 2.75 | 3.38 | -1.420 | 0.1891 |
+| Security, Privacy & Trust Barriers (`SEC_Barrier`) | 21 | 0.830 | 2.81 | 0.82 | 2.65 | 3.21 | -1.611 | 0.1334 |
+| Overall Barrier Index (`Overall_Barrier`) | 21 | — | 3.04 | 0.77 | 2.95 | 3.25 | -0.800 | 0.4434 |
+| Readiness & Adoption Outlook (`READINESS_Score`) | 21 | 0.660 | 3.32 | 0.69 | 3.20 | 3.62 | -1.665 | 0.1147 |
 
-*\*Note: For `ORG_Barrier`, $n = 14$ among adopters because `R04` selected `Not Sure` on both organizational items.*
+*\*Note: For `ORG_Barrier`, $n = 14$ among adopters because `R04` selected `Not Sure` on both organizational items. Cronbach's $\alpha$ was computed on complete cases per construct ($n = 16\text{–}21$); `TECH_Barrier`, `SEC_Barrier`, and `FIN_Barrier` all exceeded the $0.70$ reliability threshold.*
 
 At the individual item level, the strongest agreement was observed for:
 - **Lack of technical skills** (`Q_Lack_Technical_Skills`): $M = 3.47$, $SD = 1.31$, $57.9\%$ agree/strongly agree ($n = 19$ valid; $2$ `Not Sure`).
@@ -74,6 +74,17 @@ Pearson correlations were computed between each TOE barrier construct, cloud fam
 Two OLS regression models were estimated on complete cases ($n = 20$):
 1. **Adoption Stage Model** (`Adoption_Ordinal ~ TECH_Barrier + SEC_Barrier + FIN_Barrier + ORG_Barrier + Familiarity_Ordinal`): The model explained **$65.4\%$** of variance in adoption stage ($R^2 = 0.6538$, Adjusted $R^2 = 0.5301$, $df = 14$). Cloud familiarity showed the largest positive partial association ($\beta = 0.324$, $t = 1.883$, $p = 0.0806$), while technological barriers ($\beta = -0.364$, $p = 0.3085$) and security barriers ($\beta = -0.294$, $p = 0.3841$) carried negative slopes.
 2. **Readiness Model** (`READINESS_Score ~ TECH_Barrier + SEC_Barrier + FIN_Barrier + ORG_Barrier`): The four barrier constructs alone explained only $14.0\%$ of variance in readiness ($R^2 = 0.1404$, Adjusted $R^2 = -0.0889$, $df = 15$), with no statistically significant individual predictors ($p > 0.34$).
+
+#### Subgroup Comparisons by Sector and IT Capacity
+
+| Subgroup | $n$ | Adoption Rate (%) | Overall Barrier Mean | Readiness Mean |
+|---|---:|---:|---:|---:|
+| ICT Sector | 6 | 100.0% | 3.26 | 3.71 |
+| Non-ICT Sectors | 15 | 60.0% | 2.95 | 3.17 |
+| In-house IT Staff / Dept | 14 | 85.7% | 2.87 | 3.34 |
+| Outsourced / No Specialized IT | 7 | 42.9% | 3.37 | 3.29 |
+
+Adoption is universal among ICT firms ($100.0\%$) compared with $60.0\%$ in non-ICT sectors, and firms with in-house IT capacity adopt at twice the rate ($85.7\%$) of firms without specialized internal IT staff ($42.9\%$), while also perceiving lower overall barriers ($M = 2.87$ vs. $3.37$).
 
 ![Overall Barrier vs Readiness](../analysis/outputs/readiness_vs_barriers.svg)
 
