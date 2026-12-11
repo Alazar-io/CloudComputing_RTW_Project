@@ -70,3 +70,16 @@ All `Q_*` items use a 5-point Likert scale plus an explicit uncertainty option:
 |---|---|
 | `Biggest_Challenge` | Respondent's single biggest barrier preventing Ethiopian SMEs from adopting cloud computing |
 | `Recommended_Actions` | Free-text recommendations to encourage cloud computing adoption among Ethiopian SMEs |
+
+
+---
+
+## 4. Data Cleaning & Normalization Log
+
+1. **Timestamp & Identifier Removal:** Removed the raw `Timestamp` column and assigned sequential `Respondent_ID` (`R01`–`R21`).
+2. **Header Normalization:** Removed embedded line breaks from survey column headers.
+3. **Category Standardization:**
+   - Standardized `Sector` value `"Tourism"` (`R07`) to `"Hospitality / Tourism"` to match `R12` and `R20`.
+   - Standardized `Position` value `"Sale man"` (`R19`) to `"Salesperson"`.
+   - Standardized capitalization/spacing in `Main_Reason_For_Cloud` for `R08`.
+4. **Multi-Select Consistency:** Removed contradictory `"Not currently using or considering any cloud services"` (`R10`, `R11`, `R17`, `R20`) and redundant `"Not sure"` (`R13`) tags where the respondent simultaneously selected active cloud service categories.
