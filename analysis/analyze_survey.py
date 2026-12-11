@@ -412,16 +412,19 @@ def main() -> None:
 
     construct_summary = []
     for cname in ["TECH_Barrier", "SEC_Barrier", "FIN_Barrier", "ORG_Barrier", "Overall_Barrier", "READINESS_Score"]:
-        all_vals = [r[cname] for r in enriched]
-        ad_vals = [r[cname] for r in adopters]
-        na_vals = [r[cname] for r in non_adopters]
+        all_vals = [r[cname] for r in enriched if not math.isnan(r[cname])]
+        ad_vals = [r[cname] for r in adopters if not math.isnan(r[cname])]
+        na_vals = [r[cname] for r in non_adopters if not math.isnan(r[cname])]
         t_stat, df, p_val = welch_t(ad_vals, na_vals)
         construct_summary.append({
             "construct": cname,
+            "n_valid": len(all_vals),
             "mean": round(statistics.mean(all_vals), 2),
             "sd": round(statistics.stdev(all_vals), 2),
+            "adopters_n": len(ad_vals),
             "adopters_mean": round(statistics.mean(ad_vals), 2),
             "adopters_sd": round(statistics.stdev(ad_vals), 2),
+            "non_adopters_n": len(na_vals),
             "non_adopters_mean": round(statistics.mean(na_vals), 2),
             "non_adopters_sd": round(statistics.stdev(na_vals), 2),
             "welch_t": round(t_stat, 3),
@@ -433,25 +436,29 @@ def main() -> None:
     correlations = []
     predictors = ["TECH_Barrier", "SEC_Barrier", "FIN_Barrier", "ORG_Barrier", "Overall_Barrier", "Familiarity_Ordinal"]
     for pred in predictors:
-        xs = [r[pred] for r in enriched]
-        r_read, p_read = pearson_r(xs, [r["READINESS_Score"] for r in enriched])
-        r_adop, p_adop = pearson_r(xs, [r["Adoption_Ordinal"] for r in enriched])
+        valid_r = [r for r in enriched if not math.isnan(r[pred]) and not math.isnan(r["READINESS_Score"])]
+        r_read, p_read = pearson_r([r[pred] for r in valid_r], [r["READINESS_Score"] for r in valid_r])
+        valid_a = [r for r in enriched if not math.isnan(r[pred])]
+        r_adop, p_adop = pearson_r([r[pred] for r in valid_a], [r["Adoption_Ordinal"] for r in valid_a])
         correlations.append({
             "predictor": pred,
+            "n_valid": len(valid_a),
             "r_with_readiness": round(r_read, 3),
             "p_readiness": round(p_read, 4),
             "r_with_adoption_ordinal": round(r_adop, 3),
             "p_adoption": round(p_adop, 4),
         })
 
-    # 5. OLS regressions
+    # 5. OLS regressions (listwise complete cases)
     toe_names = ["TECH_Barrier", "SEC_Barrier", "FIN_Barrier", "ORG_Barrier"]
-    X_toe = [[r[c] for c in toe_names] for r in enriched]
-    reg_readiness = ols_regression(X_toe, [r["READINESS_Score"] for r in enriched], toe_names)
+    complete_read = [r for r in enriched if all(not math.isnan(r[c]) for c in toe_names + ["READINESS_Score"])]
+    X_toe = [[r[c] for c in toe_names] for r in complete_read]
+    reg_readiness = ols_regression(X_toe, [r["READINESS_Score"] for r in complete_read], toe_names)
 
     toe_fam_names = toe_names + ["Familiarity_Ordinal"]
-    X_toe_fam = [[r[c] for c in toe_fam_names] for r in enriched]
-    reg_adoption = ols_regression(X_toe_fam, [r["Adoption_Ordinal"] for r in enriched], toe_fam_names)
+    complete_adop = [r for r in enriched if all(not math.isnan(r[c]) for c in toe_fam_names)]
+    X_toe_fam = [[r[c] for c in toe_fam_names] for r in complete_adop]
+    reg_adoption = ols_regression(X_toe_fam, [r["Adoption_Ordinal"] for r in complete_adop], toe_fam_names)
 
     # 6. Thematic coding of recommendations
     rec_themes = categorize_recommendations(rows)
