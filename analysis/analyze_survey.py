@@ -229,6 +229,25 @@ def ols_regression(X: list[list[float]], y: list[float], names: list[str]) -> di
     }
 
 
+def cronbach_alpha(rows: list[dict], cols: list[str]) -> tuple[float, int]:
+    """Compute Cronbach's alpha on complete cases for the given Likert columns."""
+    complete = [
+        [LIKERT_MAP[r[c]] for c in cols]
+        for r in rows
+        if all(r[c] in LIKERT_MAP for c in cols)
+    ]
+    k = len(cols)
+    if k < 2 or len(complete) < 2:
+        return 0.0, len(complete)
+    item_vars = [statistics.variance([row[j] for row in complete]) for j in range(k)]
+    totals = [sum(row) for row in complete]
+    total_var = statistics.variance(totals)
+    if total_var == 0:
+        return 0.0, len(complete)
+    alpha = (k / (k - 1.0)) * (1.0 - sum(item_vars) / total_var)
+    return round(alpha, 3), len(complete)
+
+
 def load_data() -> list[dict]:
     with DATA_PATH.open(newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
@@ -416,9 +435,14 @@ def main() -> None:
         ad_vals = [r[cname] for r in adopters if not math.isnan(r[cname])]
         na_vals = [r[cname] for r in non_adopters if not math.isnan(r[cname])]
         t_stat, df, p_val = welch_t(ad_vals, na_vals)
+        alpha_val, alpha_n = (
+            cronbach_alpha(rows, CONSTRUCTS[cname]) if cname in CONSTRUCTS else (None, None)
+        )
         construct_summary.append({
             "construct": cname,
             "n_valid": len(all_vals),
+            "cronbach_alpha": alpha_val,
+            "alpha_n": alpha_n,
             "mean": round(statistics.mean(all_vals), 2),
             "sd": round(statistics.stdev(all_vals), 2),
             "adopters_n": len(ad_vals),
@@ -431,6 +455,29 @@ def main() -> None:
             "df": round(df, 1),
             "p_value": round(p_val, 4),
         })
+
+    # 3b. Subgroup comparisons (ICT vs Non-ICT; In-house IT vs No In-house IT)
+    ict = [r for r in enriched if r["Sector"] == "Information Technology / ICT"]
+    non_ict = [r for r in enriched if r["Sector"] != "Information Technology / ICT"]
+    inhouse_it = [r for r in enriched if r["Dedicated_IT"].startswith("Yes")]
+    no_inhouse_it = [r for r in enriched if not r["Dedicated_IT"].startswith("Yes")]
+
+    def subgroup_stats(label: str, grp: list[dict]) -> dict:
+        ad_rate = 100.0 * sum(r["Adoption_Binary"] for r in grp) / len(grp)
+        return {
+            "group": label,
+            "n": len(grp),
+            "adoption_rate_pct": round(ad_rate, 1),
+            "overall_barrier_mean": round(statistics.mean(r["Overall_Barrier"] for r in grp), 2),
+            "readiness_mean": round(statistics.mean(r["READINESS_Score"] for r in grp), 2),
+        }
+
+    subgroups = [
+        subgroup_stats("ICT Sector", ict),
+        subgroup_stats("Non-ICT Sectors", non_ict),
+        subgroup_stats("In-house IT Staff/Dept", inhouse_it),
+        subgroup_stats("Outsourced / No Specialized IT", no_inhouse_it),
+    ]
 
     # 4. Correlations with Readiness and Adoption
     correlations = []
@@ -466,8 +513,9 @@ def main() -> None:
     output = {
         "profile": profile,
         "group_sizes": {"adopters": len(adopters), "non_adopters": len(non_adopters)},
-        "likert_items": likert_items,
         "construct_summary": construct_summary,
+        "subgroups": subgroups,
+        "likert_items": likert_items,
         "correlations": correlations,
         "ols_readiness_model": reg_readiness,
         "ols_adoption_model": reg_adoption,
