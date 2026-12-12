@@ -5,6 +5,12 @@ This repository documents the research project execution, artifacts, and evoluti
 
 ---
 
+## Approved Research Proposal
+
+The approved proposal, **Challenges Affecting the Adoption of Cloud Computing Among Small and Medium Enterprises in Ethiopia**, is available in both [Markdown](proposal/proposal.md) and [original PDF](proposal/Cloud_Adoption_1.pdf) formats.
+
+---
+
 ## Repository Structure
 
 The repository is organized according to the required project guidelines:
