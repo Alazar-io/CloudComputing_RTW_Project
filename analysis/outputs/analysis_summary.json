@@ -1,0 +1,896 @@
+{
+  "profile": {
+    "n": 21,
+    "location": [
+      {
+        "category": "Addis Ababa",
+        "count": 11,
+        "pct": 52.4
+      },
+      {
+        "category": "Amhara",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Central Ethiopia",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Somali",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Oromia",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "South Ethiopia",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Afar",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Dire Dawa",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Sidama",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Gambela",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "sector": [
+      {
+        "category": "Information Technology / ICT",
+        "count": 6,
+        "pct": 28.6
+      },
+      {
+        "category": "Agriculture",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "Hospitality / Tourism",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "Transportation / Logistics",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Retail / Wholesale Trade",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Education",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Healthcare",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Financial Services",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Manufacturing",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "employees": [
+      {
+        "category": "6\u201310",
+        "count": 6,
+        "pct": 28.6
+      },
+      {
+        "category": "11\u201330",
+        "count": 6,
+        "pct": 28.6
+      },
+      {
+        "category": "31\u201350",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "1\u20135",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "More than 100",
+        "count": 2,
+        "pct": 9.5
+      }
+    ],
+    "operating_years": [
+      {
+        "category": "1\u20135 years",
+        "count": 9,
+        "pct": 42.9
+      },
+      {
+        "category": "Less than 1 year",
+        "count": 5,
+        "pct": 23.8
+      },
+      {
+        "category": "More than 15 years",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "11\u201315 years",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "6\u201310 years",
+        "count": 2,
+        "pct": 9.5
+      }
+    ],
+    "dedicated_it": [
+      {
+        "category": "Yes, a dedicated IT department",
+        "count": 7,
+        "pct": 33.3
+      },
+      {
+        "category": "Yes, one or more IT personnel",
+        "count": 7,
+        "pct": 33.3
+      },
+      {
+        "category": "No, we manage IT without specialized personnel",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "No, but we outsource IT services",
+        "count": 3,
+        "pct": 14.3
+      }
+    ],
+    "cloud_familiarity": [
+      {
+        "category": "Somewhat familiar",
+        "count": 8,
+        "pct": 38.1
+      },
+      {
+        "category": "Familiar",
+        "count": 5,
+        "pct": 23.8
+      },
+      {
+        "category": "Slightly familiar",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "Very familiar",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "Not familiar at all",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "cloud_usage_status": [
+      {
+        "category": "Yes, partially",
+        "count": 11,
+        "pct": 52.4
+      },
+      {
+        "category": "No, but we plan to adopt them",
+        "count": 5,
+        "pct": 23.8
+      },
+      {
+        "category": "Yes, extensively",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "No, and we have no current plans to adopt them",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "main_reason": [
+      {
+        "category": "Improving business efficiency",
+        "count": 7,
+        "pct": 33.3
+      },
+      {
+        "category": "Accessing data from anywhere",
+        "count": 5,
+        "pct": 23.8
+      },
+      {
+        "category": "Data backup and recovery",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "Supporting business growth",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Reducing IT costs",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Not applicable",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Reduce infrastructure cost and reliable data backup and recovery",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Improving collaboration",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "biggest_challenge": [
+      {
+        "category": "High subscription and implementation costs",
+        "count": 6,
+        "pct": 28.6
+      },
+      {
+        "category": "Lack of management support and awareness",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "Lack of technical skills and knowledge",
+        "count": 4,
+        "pct": 19.0
+      },
+      {
+        "category": "Data security and privacy concerns",
+        "count": 3,
+        "pct": 14.3
+      },
+      {
+        "category": "Unreliable internet connectivity and electricity",
+        "count": 2,
+        "pct": 9.5
+      },
+      {
+        "category": "Foreign currency exchange difficulties",
+        "count": 1,
+        "pct": 4.8
+      },
+      {
+        "category": "Lack of local cloud service provider",
+        "count": 1,
+        "pct": 4.8
+      }
+    ],
+    "cloud_services_multiselect": [
+      {
+        "service": "Cloud hosting or cloud servers (AWS, Azure, Google Cloud)",
+        "count": 13,
+        "pct_of_firms": 61.9
+      },
+      {
+        "service": "Cloud storage (Google Drive, Dropbox, OneDrive)",
+        "count": 11,
+        "pct_of_firms": 52.4
+      },
+      {
+        "service": "Cloud-based collaboration tools",
+        "count": 11,
+        "pct_of_firms": 52.4
+      },
+      {
+        "service": "Cloud-based accounting or business management systems",
+        "count": 9,
+        "pct_of_firms": 42.9
+      },
+      {
+        "service": "Cloud-based email (Gmail, Microsoft 365)",
+        "count": 6,
+        "pct_of_firms": 28.6
+      },
+      {
+        "service": "Not sure",
+        "count": 1,
+        "pct_of_firms": 4.8
+      },
+      {
+        "service": "Not currently using or considering any cloud services",
+        "count": 1,
+        "pct_of_firms": 4.8
+      }
+    ]
+  },
+  "group_sizes": {
+    "adopters": 15,
+    "non_adopters": 6
+  },
+  "construct_summary": [
+    {
+      "construct": "TECH_Barrier",
+      "n_valid": 21,
+      "cronbach_alpha": 0.787,
+      "alpha_n": 21,
+      "mean": 2.93,
+      "sd": 0.92,
+      "adopters_n": 15,
+      "adopters_mean": 2.75,
+      "adopters_sd": 0.89,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.38,
+      "non_adopters_sd": 0.92,
+      "welch_t": -1.42,
+      "df": 9.0,
+      "p_value": 0.1891
+    },
+    {
+      "construct": "SEC_Barrier",
+      "n_valid": 21,
+      "cronbach_alpha": 0.83,
+      "alpha_n": 21,
+      "mean": 2.81,
+      "sd": 0.82,
+      "adopters_n": 15,
+      "adopters_mean": 2.65,
+      "adopters_sd": 0.84,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.21,
+      "non_adopters_sd": 0.66,
+      "welch_t": -1.611,
+      "df": 11.9,
+      "p_value": 0.1334
+    },
+    {
+      "construct": "FIN_Barrier",
+      "n_valid": 21,
+      "cronbach_alpha": 0.746,
+      "alpha_n": 16,
+      "mean": 3.26,
+      "sd": 1.08,
+      "adopters_n": 15,
+      "adopters_mean": 3.3,
+      "adopters_sd": 1.2,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.17,
+      "non_adopters_sd": 0.75,
+      "welch_t": 0.305,
+      "df": 14.9,
+      "p_value": 0.7644
+    },
+    {
+      "construct": "ORG_Barrier",
+      "n_valid": 20,
+      "cronbach_alpha": 0.542,
+      "alpha_n": 16,
+      "mean": 3.45,
+      "sd": 1.17,
+      "adopters_n": 14,
+      "adopters_mean": 3.54,
+      "adopters_sd": 1.18,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.25,
+      "non_adopters_sd": 1.21,
+      "welch_t": 0.486,
+      "df": 9.3,
+      "p_value": 0.6384
+    },
+    {
+      "construct": "Overall_Barrier",
+      "n_valid": 21,
+      "cronbach_alpha": null,
+      "alpha_n": null,
+      "mean": 3.04,
+      "sd": 0.77,
+      "adopters_n": 15,
+      "adopters_mean": 2.95,
+      "adopters_sd": 0.77,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.25,
+      "non_adopters_sd": 0.77,
+      "welch_t": -0.8,
+      "df": 9.3,
+      "p_value": 0.4434
+    },
+    {
+      "construct": "READINESS_Score",
+      "n_valid": 21,
+      "cronbach_alpha": 0.66,
+      "alpha_n": 20,
+      "mean": 3.32,
+      "sd": 0.69,
+      "adopters_n": 15,
+      "adopters_mean": 3.2,
+      "adopters_sd": 0.75,
+      "non_adopters_n": 6,
+      "non_adopters_mean": 3.62,
+      "non_adopters_sd": 0.41,
+      "welch_t": -1.665,
+      "df": 16.6,
+      "p_value": 0.1147
+    }
+  ],
+  "subgroups": [
+    {
+      "group": "ICT Sector",
+      "n": 6,
+      "adoption_rate_pct": 100.0,
+      "overall_barrier_mean": 3.26,
+      "readiness_mean": 3.71
+    },
+    {
+      "group": "Non-ICT Sectors",
+      "n": 15,
+      "adoption_rate_pct": 60.0,
+      "overall_barrier_mean": 2.95,
+      "readiness_mean": 3.17
+    },
+    {
+      "group": "In-house IT Staff/Dept",
+      "n": 14,
+      "adoption_rate_pct": 85.7,
+      "overall_barrier_mean": 2.87,
+      "readiness_mean": 3.34
+    },
+    {
+      "group": "Outsourced / No Specialized IT",
+      "n": 7,
+      "adoption_rate_pct": 42.9,
+      "overall_barrier_mean": 3.37,
+      "readiness_mean": 3.29
+    }
+  ],
+  "likert_items": [
+    {
+      "item": "Q_Unreliable_Internet",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.9,
+      "sd": 1.34,
+      "median": 3.0,
+      "agree_pct": 38.1,
+      "neutral_pct": 14.3,
+      "disagree_pct": 47.6
+    },
+    {
+      "item": "Q_Electricity_Interruptions",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.62,
+      "sd": 1.12,
+      "median": 3.0,
+      "agree_pct": 19.0,
+      "neutral_pct": 38.1,
+      "disagree_pct": 42.9
+    },
+    {
+      "item": "Q_Lack_Tech_Infrastructure",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 3.24,
+      "sd": 1.18,
+      "median": 3.0,
+      "agree_pct": 38.1,
+      "neutral_pct": 33.3,
+      "disagree_pct": 28.6
+    },
+    {
+      "item": "Q_Reliability_Availability_Concerns",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.95,
+      "sd": 1.07,
+      "median": 3.0,
+      "agree_pct": 28.6,
+      "neutral_pct": 33.3,
+      "disagree_pct": 38.1
+    },
+    {
+      "item": "Q_Unauthorized_Access_Concern",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.67,
+      "sd": 1.24,
+      "median": 2.0,
+      "agree_pct": 33.3,
+      "neutral_pct": 14.3,
+      "disagree_pct": 52.4
+    },
+    {
+      "item": "Q_Data_Breaches_Cyberattacks",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 3.0,
+      "sd": 0.84,
+      "median": 3.0,
+      "agree_pct": 19.0,
+      "neutral_pct": 61.9,
+      "disagree_pct": 19.0
+    },
+    {
+      "item": "Q_Provider_Trust_Uncertainty",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.86,
+      "sd": 0.96,
+      "median": 3.0,
+      "agree_pct": 28.6,
+      "neutral_pct": 38.1,
+      "disagree_pct": 33.3
+    },
+    {
+      "item": "Q_Data_Privacy_Control_Loss",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.71,
+      "sd": 0.96,
+      "median": 2.0,
+      "agree_pct": 28.6,
+      "neutral_pct": 19.0,
+      "disagree_pct": 52.4
+    },
+    {
+      "item": "Q_High_Subscription_Costs",
+      "n_valid": 20,
+      "n_not_sure": 1,
+      "mean": 3.05,
+      "sd": 1.32,
+      "median": 3.0,
+      "agree_pct": 45.0,
+      "neutral_pct": 10.0,
+      "disagree_pct": 45.0
+    },
+    {
+      "item": "Q_Foreign_Currency_Difficulty",
+      "n_valid": 16,
+      "n_not_sure": 5,
+      "mean": 3.12,
+      "sd": 1.02,
+      "median": 3.0,
+      "agree_pct": 31.2,
+      "neutral_pct": 37.5,
+      "disagree_pct": 31.2
+    },
+    {
+      "item": "Q_Lack_Technical_Skills",
+      "n_valid": 19,
+      "n_not_sure": 2,
+      "mean": 3.47,
+      "sd": 1.31,
+      "median": 4.0,
+      "agree_pct": 57.9,
+      "neutral_pct": 10.5,
+      "disagree_pct": 31.6
+    },
+    {
+      "item": "Q_Lack_Awareness_Mgmt_Support",
+      "n_valid": 17,
+      "n_not_sure": 4,
+      "mean": 3.35,
+      "sd": 1.22,
+      "median": 3.0,
+      "agree_pct": 47.1,
+      "neutral_pct": 17.6,
+      "disagree_pct": 35.3
+    },
+    {
+      "item": "Q_Lack_Finance_Clear_Strategy",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 3.43,
+      "sd": 1.25,
+      "median": 3.0,
+      "agree_pct": 47.6,
+      "neutral_pct": 33.3,
+      "disagree_pct": 19.0
+    },
+    {
+      "item": "Q_Has_Tech_Infrastructure",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 2.9,
+      "sd": 1.14,
+      "median": 3.0,
+      "agree_pct": 33.3,
+      "neutral_pct": 19.0,
+      "disagree_pct": 47.6
+    },
+    {
+      "item": "Q_Willing_To_Adopt_If_Addressed",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 3.62,
+      "sd": 0.97,
+      "median": 4.0,
+      "agree_pct": 61.9,
+      "neutral_pct": 28.6,
+      "disagree_pct": 9.5
+    },
+    {
+      "item": "Q_Has_Skills_Mgmt_Support",
+      "n_valid": 21,
+      "n_not_sure": 0,
+      "mean": 3.14,
+      "sd": 0.85,
+      "median": 3.0,
+      "agree_pct": 42.9,
+      "neutral_pct": 28.6,
+      "disagree_pct": 28.6
+    },
+    {
+      "item": "Q_Benefits_Outweigh_Challenges",
+      "n_valid": 20,
+      "n_not_sure": 1,
+      "mean": 3.6,
+      "sd": 0.88,
+      "median": 4.0,
+      "agree_pct": 70.0,
+      "neutral_pct": 20.0,
+      "disagree_pct": 10.0
+    }
+  ],
+  "correlations": [
+    {
+      "predictor": "TECH_Barrier",
+      "n_valid": 21,
+      "r_with_readiness": 0.147,
+      "p_readiness": 0.5252,
+      "r_with_adoption_ordinal": -0.613,
+      "p_adoption": 0.0031
+    },
+    {
+      "predictor": "SEC_Barrier",
+      "n_valid": 21,
+      "r_with_readiness": 0.175,
+      "p_readiness": 0.4472,
+      "r_with_adoption_ordinal": -0.543,
+      "p_adoption": 0.011
+    },
+    {
+      "predictor": "FIN_Barrier",
+      "n_valid": 21,
+      "r_with_readiness": 0.27,
+      "p_readiness": 0.2364,
+      "r_with_adoption_ordinal": -0.13,
+      "p_adoption": 0.5749
+    },
+    {
+      "predictor": "ORG_Barrier",
+      "n_valid": 20,
+      "r_with_readiness": 0.06,
+      "p_readiness": 0.8016,
+      "r_with_adoption_ordinal": -0.175,
+      "p_adoption": 0.4617
+    },
+    {
+      "predictor": "Overall_Barrier",
+      "n_valid": 21,
+      "r_with_readiness": 0.185,
+      "p_readiness": 0.4222,
+      "r_with_adoption_ordinal": -0.487,
+      "p_adoption": 0.0253
+    },
+    {
+      "predictor": "Familiarity_Ordinal",
+      "n_valid": 21,
+      "r_with_readiness": 0.21,
+      "p_readiness": 0.3605,
+      "r_with_adoption_ordinal": 0.677,
+      "p_adoption": 0.0007
+    }
+  ],
+  "ols_readiness_model": {
+    "n": 20,
+    "df_residual": 15,
+    "r2": 0.1404,
+    "adj_r2": -0.0889,
+    "terms": [
+      {
+        "term": "Intercept",
+        "beta": 2.6956,
+        "se": 0.6424,
+        "t": 4.196,
+        "p": 0.0008
+      },
+      {
+        "term": "TECH_Barrier",
+        "beta": -0.2793,
+        "se": 0.3649,
+        "t": -0.765,
+        "p": 0.4559
+      },
+      {
+        "term": "SEC_Barrier",
+        "beta": 0.4053,
+        "se": 0.4156,
+        "t": 0.975,
+        "p": 0.3449
+      },
+      {
+        "term": "FIN_Barrier",
+        "beta": 0.1149,
+        "se": 0.2207,
+        "t": 0.521,
+        "p": 0.6101
+      },
+      {
+        "term": "ORG_Barrier",
+        "beta": -0.0413,
+        "se": 0.2024,
+        "t": -0.204,
+        "p": 0.8412
+      }
+    ]
+  },
+  "ols_adoption_model": {
+    "n": 20,
+    "df_residual": 14,
+    "r2": 0.6538,
+    "adj_r2": 0.5301,
+    "terms": [
+      {
+        "term": "Intercept",
+        "beta": 1.5532,
+        "se": 1.0321,
+        "t": 1.505,
+        "p": 0.1545
+      },
+      {
+        "term": "TECH_Barrier",
+        "beta": -0.3641,
+        "se": 0.3445,
+        "t": -1.057,
+        "p": 0.3085
+      },
+      {
+        "term": "SEC_Barrier",
+        "beta": -0.2937,
+        "se": 0.3269,
+        "t": -0.898,
+        "p": 0.3841
+      },
+      {
+        "term": "FIN_Barrier",
+        "beta": 0.086,
+        "se": 0.1793,
+        "t": 0.479,
+        "p": 0.639
+      },
+      {
+        "term": "ORG_Barrier",
+        "beta": 0.2457,
+        "se": 0.1593,
+        "t": 1.543,
+        "p": 0.1452
+      },
+      {
+        "term": "Familiarity_Ordinal",
+        "beta": 0.3239,
+        "se": 0.172,
+        "t": 1.883,
+        "p": 0.0806
+      }
+    ]
+  },
+  "recommendation_themes": [
+    {
+      "theme": "Local Cloud Providers & Affordable Pricing",
+      "count": 10,
+      "pct_of_respondents": 47.6,
+      "respondents": [
+        "R02",
+        "R04",
+        "R06",
+        "R10",
+        "R12",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R21"
+      ]
+    },
+    {
+      "theme": "Government & Management Support",
+      "count": 9,
+      "pct_of_respondents": 42.9,
+      "respondents": [
+        "R06",
+        "R07",
+        "R08",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R19",
+        "R20"
+      ]
+    },
+    {
+      "theme": "Awareness, Training & Experience Sharing",
+      "count": 8,
+      "pct_of_respondents": 38.1,
+      "respondents": [
+        "R01",
+        "R03",
+        "R06",
+        "R07",
+        "R13",
+        "R14",
+        "R16",
+        "R20"
+      ]
+    },
+    {
+      "theme": "Infrastructure (Internet & Power)",
+      "count": 5,
+      "pct_of_respondents": 23.8,
+      "respondents": [
+        "R01",
+        "R05",
+        "R06",
+        "R07",
+        "R09"
+      ]
+    },
+    {
+      "theme": "Security & Data Protection Regulation",
+      "count": 4,
+      "pct_of_respondents": 19.0,
+      "respondents": [
+        "R01",
+        "R02",
+        "R11",
+        "R17"
+      ]
+    },
+    {
+      "theme": "Local-Language Support",
+      "count": 1,
+      "pct_of_respondents": 4.8,
+      "respondents": [
+        "R15"
+      ]
+    }
+  ]
+}
