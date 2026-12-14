@@ -2,7 +2,7 @@
 
 ## Scope
 
-This review uses the anonymized, cleaned survey file data/sme_cloud_adoption_survey_clean.csv and the existing script in analysis/analyze_survey.py. It documents checks on the available cleaned file; it does not claim comparison against the original form exports or independently verify how the data were collected. The open-ended material reviewed here is the survey's Recommended_Actions field. No interview transcripts were present in this dataset, so these are survey recommendation themes, not interview findings.
+This review uses the anonymized, cleaned survey file data/sme_cloud_adoption_survey_clean.csv and the existing script in analysis/analyze_survey.py. It documents checks on the cleaned file available at the time of review; it does not claim comparison against original questionnaire submissions or independent verification of data collection. The open-ended material reviewed here is the survey's Recommended_Actions field, so the themes reported below are survey recommendation themes, not interview findings. Interview data collection and organization are still in progress; interview findings should be incorporated only if transcripts are completed and included in the final analysis.
 
 ## Data preparation and quality checks
 
@@ -40,4 +40,4 @@ The most frequent coded recommendation was building awareness, skills, and pract
 
 ## Suggested report use
 
-Use the quality-check summary to describe the cleaned dataset and the manual coding table to summarize survey recommendations. Keep the existing quantitative outputs as the source for descriptive and statistical results. State the sample-size and small-sample limitations, and avoid claims about interviews or data validation against raw submissions unless those materials are later reviewed.
+Use the quality-check summary to describe the cleaned dataset and the manual coding table to summarize survey recommendations. Keep the existing quantitative outputs as the source for descriptive and statistical results. Describe the findings as based on the survey data analyzed here; update the analysis if interview transcripts or other planned evidence are completed and incorporated. Do not claim validation against original submissions unless such a comparison is actually performed.
